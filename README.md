@@ -51,11 +51,11 @@ Một game Tower Defense đậm chất ?, được viết hoàn toàn bằng Pyt
 
 ## Giới thiệu
 
-**Hắc Quốc Thủ Thành** là game Tower Defense lấy cảm hứng từ một câu chuyện khoa học viễn tưởng, nơi thế giới bị chia cắt mạnh mẽ bởi 2 chủng tộc và 2 thế giới đối lập nhau. Người chơi điều khiển Nữ hoàng Thanh Hoa của Hắc Quốc, xây dựng hệ thống tháp phòng thủ để chống lại đại quân Bạch Quốc xâm lược.
+**Hắc Quốc Thủ Thành** là tựa game Tower Defense chiến thuật kết hợp cấu trúc dữ liệu và giải thuật (DSA), được xây dựng hoàn toàn bằng Python và Pygame. Người chơi vào vai người chỉ huy phòng thủ của Hắc Quốc, bố trí và nâng cấp hệ thống tháp phòng tuyến đa dạng để ngăn chặn các đợt tiến công dồn dập từ quân đoàn xâm lược.
 
-### Cốt truyện
+### Bối cảnh & Cốt truyện
 
-Thế giới Hình Khối bị chia cắt thành hai cực đối lập: **Bạch Quốc** phương Bắc (khoa học, công nghệ) và **Hắc Quốc** phương Nam (tình nghĩa, đoàn kết). Khi vua NamDinh của Bạch Quốc phát động chiến tranh vì định kiến chủng tộc, Nữ hoàng Thanh Hoa phải dùng chiến thuật phòng thủ đỉnh cao để bảo vệ Hắc Quốc.
+Trò chơi lấy cảm hứng từ bối cảnh khoa học viễn tưởng giả tưởng tại Thế giới Hình Khối. Khi hòa ước bị phá vỡ và chiến tranh bùng nổ, Hắc Quốc phải vận dụng tối đa chiến thuật phòng ngự, địa hình chiến trường và tài nguyên hạn hẹp để bảo vệ thành trì trước sức ép tấn công áp đảo.
 
 ---
 
