@@ -116,6 +116,9 @@ File thực thi sẽ nằm trong thư mục `dist/`.
 ---
 
 ## Changelog
+### v2.0 (Cuối 2026)
+### v2.0 (Cuối 2026)
+- ✅ **BẢN 3D REMASTERED** (Three.js) - dư token nên remaster lại sang 3D để thử nghiệm Three.js, chơi trực tiếp tại bersious.io.vn/hqtt
 
 ### v1.2 (Đêm 22/5/2026)
 - ✅ **Sửa audio alternation** — nhạc nền luân phiên mượt mà, không bị lặp lại từ đầu khi chuyển state
