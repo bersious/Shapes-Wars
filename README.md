@@ -149,8 +149,8 @@ File thực thi sẽ nằm trong thư mục `dist/`.
 ## Changelog
 
 ### 💥💥v2.0  2027
-- ✅ **BẢN 3D REMASTERED** (Three.js) - dư token nên remaster lại sang 3D để thử nghiệm Three.js, chơi trực tiếp tại bersious.io.vn/hqtt
-
+- ✅ **BẢN 3D REMASTERED** (Three.js) - dư token nên remaster lại sang 3D để mình nghiên cứu thử cái three.js, mở màn lấn sang game blender
+- 
 ### v1.2 (Đêm 22/5/2026)
 - ✅ **Sửa audio alternation** — nhạc nền luân phiên mượt mà, không bị lặp lại từ đầu khi chuyển state
 - ✅ **Sửa Level 0 Tutorial** — quái chỉ spawn Lurker, tự động đi tới tháp ngẫu nhiên, bị bắn khi trong tầm
