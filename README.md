@@ -1,7 +1,5 @@
 # Hắc Quốc Thủ Thành (Shapes Wars)
 
-> **[THÔNG BÁO] Đã phát hành phiên bản nâng cấp toàn diện Hắc Quốc Thủ Thành Remastered 3D (Three.js + WebGL2 + Blender 4.2.9 LTS)**
-> Chơi trực tiếp trên trình duyệt máy tính và điện thoại/tablet, không cần cài đặt.
 
 <p align="center">
   <a href="https://bersious.io.vn/hqtt">
