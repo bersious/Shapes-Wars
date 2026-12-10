@@ -10,15 +10,15 @@
 ## Hắc Quốc Thủ Thành Remastered 3D (Web Demo)
 
 - **Chơi thử ngay tại:** [https://bersious.io.vn/hqtt](https://bersious.io.vn/hqtt)
-- **Đồ họa Ultra đa chế độ:** Nổi bật với chế độ **3D Nguyên Bản** (bối cảnh riêng từng ải từ Dung Nham tới Hư Không, đổ bóng hốc **N8AO**, khử răng cưa **SMAA**, ánh sáng **HDR Bloom**, bản đồ **Normal/Roughness 512x512**) cùng tùy chọn bộ lọc **Pixel Hắc Ám (2px / 3px / 4px)** tinh chỉnh tương phản sắc nét.
+- **Đồ họa Ultra đa chế độ:** Nổi bật với chế độ **3D ĐẲNG CẤP VŨ TRỤ** (bối cảnh riêng từng ải từ Dung Nham tới Hư Không, đổ bóng hốc **N8AO**, khử răng cưa **SMAA**, ánh sáng **HDR Bloom**, bản đồ **Normal/Roughness 512x512**) cùng tùy chọn bộ lọc **Pixel Hắc Ám (2px / 3px / 4px)** tinh chỉnh tương phản sắc nét.
 - **Mô hình & Hoạt ảnh Blender 3D:** Toàn bộ 7 đài phòng thủ, 3 lãnh chúa, 6 binh chủng và 20 vật thể bối cảnh được dựng bằng Blender 4.2.9 LTS kèm hoạt ảnh xương (`Idle`, `Walk`, `Attack`, `Cast`) và xoay nòng ngắm mục tiêu theo thời gian thực.
 - **Chiến thuật & UI/UX nâng cấp:** Quân Bạch Quốc chia vai trò tập kích tháp canh, thọc sườn pháo binh và vây hãm thành trì; bộ biểu tượng tháp HUD sắc nét, cơ chế nạp tài nguyên đầy đủ trước mỗi ải và Thư Viện Chiến Trường 3D bố cục chữ T tối ưu trên mọi kích thước màn hình.
 
-### Hình ảnh thực tế bản Remastered 3D (Chế độ Ultra 3D Nguyên Bản)
+### Hình ảnh thực tế bản Remastered 3D (Chế độ Ultra 3D)
 
 | Sảnh Chính 3D & Nữ Hoàng Thanh Hoa | Ultra 3D Nguyên Bản: Ải 8 Dung Nham (N8AO + Bloom) |
 | :---: | :---: |
-| ![Sảnh Chính Remastered 3D](assets/remastered/01-menu-3d.jpg) | ![Ultra 3D Nguyên Bản Ải 8 Dung Nham](assets/remastered/02-battle-ultra-3d-volcano.jpg) |
+| ![Sảnh Chính Remastered 3D](assets/remastered/01-menu-3d.jpg) | ![Ultra 3D Ải 8 Dung Nham](assets/remastered/02-battle-ultra-3d-volcano.jpg) |
 | **Ultra 3D Nguyên Bản: Ải 10 Bạch Quốc Công Thành** | **Thư Viện Chiến Trường 3D (Giao Diện Mới & Tháp Cấp 3)** |
 | ![Ultra 3D Nguyên Bản Ải 10](assets/remastered/03-battle-ultra-3d.jpg) | ![Thư Viện Chiến Trường 3D](assets/remastered/04-codex-blender.jpg) |
 
