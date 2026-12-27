@@ -83,7 +83,7 @@ Một game Tower Defense đậm chất ?, được viết hoàn toàn bằng Pyt
 <p align="center">
   <img src="assets/demo/07-chon-phe.jpg" alt="Chọn màu da cho phe của bạn" width="600" />
   <br />
-  <em>18/05/2026 nhé, rõ khổ (mình ko racist )😑</em>
+  <em>18/05/2026 nhé, cảm ơn đã chỉ ra điểm nhạy cảm này (mình ko racist )😑</em>
 </p>
 
 ---
