@@ -80,6 +80,12 @@ Một game Tower Defense đậm chất ?, được viết hoàn toàn bằng Pyt
 | ![Wave Preview](assets/demo/05-wave-preview.png) | ![Victory](assets/demo/06-victory.png) |
 | *Story* | *Outro* |
 
+<p align="center">
+  <img src="assets/demo/07-chon-phe.jpg" alt="Chọn màu da cho phe của bạn" width="600" />
+  <br />
+  <em>rõ khổ (mình ko racist )😑</em>
+</p>
+
 ---
 
 ## Giới thiệu
