@@ -14,13 +14,15 @@
 - **Mô hình & Hoạt ảnh Blender 3D:** Toàn bộ 7 đài phòng thủ, 3 lãnh chúa, 6 binh chủng và 20 vật thể bối cảnh được dựng bằng Blender 4.2.9 LTS kèm hoạt ảnh xương (`Idle`, `Walk`, `Attack`, `Cast`) và xoay nòng ngắm mục tiêu theo thời gian thực.
 - **Chiến thuật & UI/UX nâng cấp:** Quân Bạch Quốc chia vai trò tập kích tháp canh, thọc sườn pháo binh và vây hãm thành trì; bộ biểu tượng tháp HUD sắc nét, cơ chế nạp tài nguyên đầy đủ trước mỗi ải và Thư Viện Chiến Trường 3D bố cục chữ T tối ưu trên mọi kích thước màn hình.
 
-### Hình ảnh thực tế bản Remastered 3D (Chế độ Ultra 3D)
+### Hình ảnh thực tế bản Remastered 3D (Giao Diện Mới & Chế Độ Ultra 3D)
 
-| Sảnh Chính 3D & Nữ Hoàng Thanh Hoa | Ultra 3D Nguyên Bản: Ải 8 Dung Nham (N8AO + Bloom) |
+| Sảnh Chính Mới (Vesper UI & 12 Tranh Nền 2.5D) | Bản Đồ Chiến Dịch 10 Ải & Chế Độ Vô Tận |
 | :---: | :---: |
-| ![Sảnh Chính Remastered 3D](assets/remastered/01-menu-3d.jpg) | ![Ultra 3D Ải 8 Dung Nham](assets/remastered/02-battle-ultra-3d-volcano.jpg) |
-| **Ultra 3D Nguyên Bản: Ải 10 Bạch Quốc Công Thành** | **Thư Viện Chiến Trường 3D (Giao Diện Mới & Tháp Cấp 3)** |
-| ![Ultra 3D Nguyên Bản Ải 10](assets/remastered/03-battle-ultra-3d.jpg) | ![Thư Viện Chiến Trường 3D](assets/remastered/04-codex-blender.jpg) |
+| ![Sảnh Chính Remastered 3D](assets/remastered/01-menu-3d.jpg) | ![Bản Đồ Chiến Dịch 10 Ải](assets/remastered/05-world-map.jpg) |
+| **Thư Viện 3D: Nữ Hoàng Thanh Hoa (Đại Điện Thạch Anh)** | **Thư Viện 3D: Đại Bác Sấm Đen Cấp 2 (Hồ Thiên Nga)** |
+| ![Thư Viện 3D Nữ Hoàng Thanh Hoa](assets/remastered/06-codex-queen.jpg) | ![Thư Viện 3D Đại Bác Sấm Đen](assets/remastered/04-codex-blender.jpg) |
+| **Ultra 3D Nguyên Bản: Ải 8 Dung Nham (N8AO + Bloom)** | **Ultra 3D Nguyên Bản: Ải 10 Bạch Quốc Công Thành** |
+| ![Ultra 3D Ải 8 Dung Nham](assets/remastered/02-battle-ultra-3d-volcano.jpg) | ![Ultra 3D Nguyên Bản Ải 10](assets/remastered/03-battle-ultra-3d.jpg) |
 
 <p align="center">
   <a href="https://bersious.io.vn/hqtt"><strong>&raquo; Bấm vào đây để vào trang chơi Demo Remastered 3D (bersious.io.vn/hqtt) &laquo;</strong></a>
