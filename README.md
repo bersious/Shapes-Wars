@@ -150,6 +150,9 @@ File thực thi sẽ nằm trong thư mục `dist/`.
 
 ## Changelog
 
+### 💥💥v2.001  2027
+- Sửa lại chi tiết mở đầu game chọn màu da vì có góp ý nó gây hiểu lầm (cảm ơn nhiều lắm) 🙏🏻😭..
+
 ### 💥💥v2.0  2027
 - ✅ **BẢN 3D REMASTERED** (Three.js) - dư token với thấy cái game gốc sợ bị nhà tuyển dụng nhìn vào đánh giá nên mình remaster lại sang 3D, sẵn để mình nghiên cứu thử cái three.js, mở màn lấn sang vọc game/AI blender. (mình vẫn giữ cái cốt truyện từ tiểu thuyết nguyên bản như game gốc nhé, ừm và cả cái pbct 80 đô mua daden mình cũng bê y nguyên lại từ tháng 5)
 ### v1.2 (Đêm 22/5/2026)
